@@ -1,3 +1,4 @@
+import utils.session
 import tweepy
 from kafka import KafkaProducer
 import logging
